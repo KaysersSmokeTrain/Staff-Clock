@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaysers Smoke Train Staff Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="brand">🚂 Kaysers Smoke Train</div>
+    <h1>Staff Login / Logout</h1>
+    <p class="muted">Scan the QR code, enter your name, then clock in, clock out, or start/end a break.</p>
+
+    <label>Staff name</label>
+    <input id="staffName" placeholder="Example: Scotty" autocomplete="name" />
+
+    <label>Location / Event</label>
+    <input id="location" placeholder="Example: Nambour Garden Show" />
+
+    <div class="buttons">
+      <button class="green" onclick="record('CLOCK IN')">Clock In</button>
+      <button class="orange" onclick="record('BREAK START')">Start Break</button>
+      <button class="blue" onclick="record('BREAK END')">End Break</button>
+      <button class="red" onclick="record('CLOCK OUT')">Clock Out</button>
+    </div>
+
+    <p id="message" class="message"></p>
+    <a class="adminLink" href="admin.html">Owner/Admin View</a>
+  </main>
+
+<script src="app.js"></script>
+</body>
+</html>

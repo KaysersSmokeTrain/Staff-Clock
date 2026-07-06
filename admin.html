@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaysers Staff Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wide-card">
+    <div class="brand">🚂 Kaysers Smoke Train</div>
+    <h1>Staff Time Records</h1>
+    <p class="muted">View staff clock in/out, break start/end, and export to CSV.</p>
+
+    <div class="topbar">
+      <input id="search" placeholder="Search staff or location" oninput="renderRecords()" />
+      <button onclick="exportCSV()">Export CSV</button>
+      <button class="red" onclick="clearRecords()">Clear Records</button>
+    </div>
+
+    <div class="tableWrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Staff</th>
+            <th>Action</th>
+            <th>Location/Event</th>
+          </tr>
+        </thead>
+        <tbody id="recordsBody"></tbody>
+      </table>
+    </div>
+
+    <a class="adminLink" href="index.html">Back to Staff Page</a>
+  </main>
+
+<script src="app.js"></script>
+<script>renderRecords();</script>
+</body>
+</html>
